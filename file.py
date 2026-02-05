@@ -1,8 +1,8 @@
 import os
 import shutil
 
-Source_Dir = "https:\\raw.githubusercontent.com/priyankakadam10/repo/main/input"
-Destination_Dir = "https:\\raw.githubusercontent.com/priyankakadam10/repo/main/Output"
+Source_Dir = "https://raw.githubusercontent.com/priyankakadam10/repo/main/input"
+Destination_Dir = "https://raw.githubusercontent.com/priyankakadam10/repo/main/Output"
 
 os.makedirs(Source_Dir, exist_ok=true)
 os.makedirs(Destination_Dir, exist_ok=true)
